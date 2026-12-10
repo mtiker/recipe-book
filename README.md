@@ -1,4 +1,4 @@
-# Recipe Book
+# Italian Recipe Book
 A collection of cookig recipes.
 
 ## Recipes
